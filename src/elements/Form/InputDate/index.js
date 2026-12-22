@@ -2,6 +2,7 @@ import React, { useState, useRef, useEffect } from "react";
 import propTypes from "prop-types";
 
 import { DateRange } from "react-date-range";
+import { enUS } from "date-fns/locale";
 
 import "./index.scss";
 import "react-date-range/dist/styles.css"; // main css file
@@ -70,6 +71,7 @@ export default function Date(props) {
         {isShowed && (
           <div className="date-range-wrapper">
             <DateRange
+              locale={enUS}
               editableDateInputs={true}
               onChange={datePickerChange}
               moveRangeOnFirstSelection={false}
