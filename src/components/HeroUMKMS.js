@@ -6,9 +6,8 @@ const HeroUMKMS = (props) => {
   const umkm = data.umkms;
   return (
     <div>
-      {" "}
       {umkm
-        .filter((umkm) => umkm.id == props.umkmID)
+        .filter((item) => String(item.id) === String(props.umkmID))
         .map((filteredumkm) => (
           <div
             className="hero-section"
@@ -17,10 +16,10 @@ const HeroUMKMS = (props) => {
             }}
           >
             <div className="hero-text">
-              <h1 className="header-text"> {filteredumkm.tag} </h1>{" "}
-            </div>{" "}
+              <h1 className="header-text"> {filteredumkm.tag} </h1>
+            </div>
           </div>
-        ))}{" "}
+        ))}
     </div>
   );
 };
