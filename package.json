@@ -16,7 +16,9 @@
     "react-dom": "^18.1.0",
     "react-scripts": "^5.0.1",
     "web-vitals": "^2.1.4",
-    "sass": "^1.83.0"
+    "sass": "^1.83.0",
+    "react-date-range": "^2.0.1",
+    "date-fns": "^2.30.0"
   },
   "scripts": {
     "dev": "react-scripts start",
